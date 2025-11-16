@@ -394,13 +394,13 @@
 		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.wrl"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -2.5 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -180 -0 -0)
 			)
 		)
 	)
@@ -688,7 +688,7 @@
 		(descr "simple 2-pin terminal block, pitch 5.08mm, revamped version of bornier2")
 		(tags "terminal block bornier2")
 		(property "Reference" "J5"
-			(at -3.3782 1.5748 180)
+			(at -3.3782 1.5748 0)
 			(layer "F.SilkS")
 			(uuid "488979a7-bab1-448e-92c6-44845fe9a6c4")
 			(effects
@@ -712,7 +712,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "83798b88-7ad7-49fd-98fe-db8850544389")
@@ -724,7 +724,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "04a74a04-c108-43fe-aaaa-0f19cb8fb284")
@@ -926,15 +926,15 @@
 			(uuid "cb4657e1-98f0-49ee-9678-7a882d327ed2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/TerminalBlock.3dshapes/TerminalBlock_bornier-2_P5.08mm.wrl"
+		(model "C:/Users/Antonio Goma/Documents/KiCad/KiCad Libraries/Breadboard_Power_Supply 3D_Models/282837-2--3DModel-STEP-269445.STEP"
 			(offset
-				(xyz 2.539999962 0 0)
+				(xyz 2.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 180)
 			)
 		)
 	)
@@ -1395,13 +1395,13 @@
 		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.wrl"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -2.5 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 180 -0 -0)
 			)
 		)
 	)
@@ -2254,6 +2254,17 @@
 			(uuid "9fe94b35-1e9f-46ae-ba9c-17558ccd9b92")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/Antonio Goma/Documents/KiCad/KiCad Libraries/Breadboard_Power_Supply 3D_Models/EG1218--3DModel-STEP-1.STEP"
+			(offset
+				(xyz 2.5 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
 	)
 	(footprint "Connector_BarrelJack:BarrelJack_Horizontal"
 		(layer "F.Cu")
@@ -2262,7 +2273,7 @@
 		(descr "DC Barrel Jack")
 		(tags "Power Jack")
 		(property "Reference" "J1"
-			(at -10.191 6.096 0)
+			(at 1.985 -2.65 0)
 			(layer "F.SilkS")
 			(uuid "a2dcaac3-c581-4d66-a3bf-0664c8bf92a7")
 			(effects
@@ -3908,7 +3919,7 @@
 		(descr "simple 2-pin terminal block, pitch 5.08mm, revamped version of bornier2")
 		(tags "terminal block bornier2")
 		(property "Reference" "J2"
-			(at -3.4798 2.54 180)
+			(at -3.4798 2.54 0)
 			(layer "F.SilkS")
 			(uuid "45d781ac-12bc-4a9f-9a20-797c306571c4")
 			(effects
@@ -3931,7 +3942,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "de111c96-17d4-482f-ae45-513d69598607")
@@ -3943,7 +3954,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7e11cd94-988f-4724-96aa-afe258d9e36d")
@@ -4145,15 +4156,15 @@
 			(uuid "1a4dfa40-7812-4ee9-bd5a-6004681e3f1f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/TerminalBlock.3dshapes/TerminalBlock_bornier-2_P5.08mm.wrl"
+		(model "C:/Users/Antonio Goma/Documents/KiCad/KiCad Libraries/Breadboard_Power_Supply 3D_Models/282837-2--3DModel-STEP-269445.STEP"
 			(offset
-				(xyz 2.539999962 0 0)
+				(xyz 2.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 180)
 			)
 		)
 	)
